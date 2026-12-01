@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="green">#1B5E20</color>
+    <color name="light_green">#66BB6A</color>
     <color name="tile_background">#E6E6E6</color>
     <color name="tile_text">#212121</color>
 </resources>
