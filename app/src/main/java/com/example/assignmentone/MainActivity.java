@@ -1,5 +1,6 @@
 package com.example.assignmentone;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
@@ -16,6 +17,8 @@ public class MainActivity extends AppCompatActivity {
 
     public void onFacilitiesClick(View view) {
         Toast.makeText(this, "Facilities clicked", Toast.LENGTH_SHORT).show();
+
+        startActivity(new Intent(this, DetailActivity.class));
     }
 
     public void onEventsClick(View view) {
@@ -30,3 +33,4 @@ public class MainActivity extends AppCompatActivity {
         Toast.makeText(this, "Support clicked", Toast.LENGTH_SHORT).show();
     }
 }
+
