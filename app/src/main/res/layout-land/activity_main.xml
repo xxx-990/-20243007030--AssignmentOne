@@ -6,6 +6,7 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
+    <!-- Banner: campus photo with the CampusLife title (smaller weight in landscape) -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -29,6 +30,7 @@
             android:textSize="40sp" />
     </FrameLayout>
 
+    <!-- Landscape layout: the four topic buttons are placed in a single row -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -64,7 +66,7 @@
                 android:textColor="@android:color/white" />
         </LinearLayout>
 
-        <!-- Events -->
+        <!-- Events (index 1) -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -93,7 +95,7 @@
                 android:textColor="@android:color/white" />
         </LinearLayout>
 
-        <!-- Clubs -->
+        <!-- Clubs (index 2) -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -122,7 +124,7 @@
                 android:textColor="@android:color/white" />
         </LinearLayout>
 
-        <!-- Support -->
+        <!-- Support (index 3) -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"

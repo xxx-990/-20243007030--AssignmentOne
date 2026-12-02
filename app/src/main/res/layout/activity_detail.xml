@@ -6,6 +6,7 @@
     android:orientation="vertical"
     tools:context=".DetailActivity">
 
+    <!-- Banner area: topic icon on the left, short topic name on the right -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -25,6 +26,7 @@
             android:orientation="horizontal"
             android:padding="@dimen/spacing_medium">
 
+            <!-- Icon of the selected topic, filled in by DetailActivity at runtime -->
             <ImageView
                 android:id="@+id/detail_icon"
                 android:layout_width="0dp"
@@ -34,6 +36,7 @@
                 android:scaleType="fitCenter"
                 android:src="@drawable/img_btn_facilities" />
 
+            <!-- Short topic name shown over the photo, also set at runtime -->
             <TextView
                 android:id="@+id/detail_header_title"
                 android:layout_width="0dp"
@@ -51,6 +54,7 @@
         </LinearLayout>
     </FrameLayout>
 
+    <!-- Scrollable area: long title and the topic description, both from array.xml -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -63,6 +67,7 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
+            <!-- Long title of the selected topic -->
             <TextView
                 android:id="@+id/detail_title"
                 android:layout_width="match_parent"
@@ -71,6 +76,7 @@
                 android:textSize="@dimen/detail_title_text_size"
                 android:textStyle="bold" />
 
+            <!-- Body text of the selected topic -->
             <TextView
                 android:id="@+id/detail_content"
                 android:layout_width="match_parent"
