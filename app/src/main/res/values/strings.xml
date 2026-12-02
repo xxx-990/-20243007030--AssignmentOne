@@ -7,4 +7,11 @@
     <string name="label_events">Events</string>
     <string name="label_clubs">Clubs</string>
     <string name="label_support">Support</string>
+    <string-array name="string_array_headers">
+        <item>Facilities</item>
+        <item>Events</item>
+        <item>Clubs</item>
+        <item>Support</item>
+    </string-array>
+    <string name="detail_icon_description">CampusLife topic icon</string>
 </resources>
